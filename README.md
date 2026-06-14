@@ -51,4 +51,4 @@ player.load(videoId = "abc123", autoplay = false)
 
 ## License
 
-MIT © [ZynU](https://zynu.net)
+MIT © ZynU
