@@ -1,6 +1,6 @@
 # zynu-mobile-sdk
 
-Official Android SDK for the [ZynU](https://zynu.net) video platform.
+Official Android SDK for the ZynU video platform.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-1.9-7F52FF)
 ![Min SDK](https://img.shields.io/badge/minSdk-24-green)
